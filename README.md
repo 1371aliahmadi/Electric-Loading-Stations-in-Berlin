@@ -170,3 +170,7 @@ The following visualizations compare residential density (demand) against chargi
 ![Charging Stations](/doc/charging_stations.png)
 
 You can check the application live at: https://electric-loading-stations-in-berlin.streamlit.app/
+
+## Team
+
+Team project at BHT Berlin (winter semester 2025/26), built together with classmates including Ramez Chreide, who made the original commits. We worked on the analysis jointly rather than splitting it into parts, so every team member worked on and can explain the whole project. This is my copy for my portfolio.
