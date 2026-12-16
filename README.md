@@ -1,4 +1,7 @@
-# Electric-Loading-Stations-in-Berlin
+# EV Charging Stations in Berlin: Gap Analysis
+
+Where does Berlin need more public charging stations? A geospatial comparison of residents (demand) and charging points (supply) per postal code. **[Live app](https://electric-loading-stations-in-berlin.streamlit.app/)**
+
 Electric mobility is essential in order to reduce emission of green house gases. In recent years sales and usage of electric vehicles has accelerated significantly. However lack of electric charging stations in many areas remains impediment for further success. Based on geovisualization of different datasets referring to Berlin we want to analyze demand for additional electric charging stations. 
  
 In general, areas with large population and low number of charging stations have demand for more of them. Furthermore large number of one-family-houses reduces demand, because owners of electric car install charger on their private property. However reliable and free data about ratios of housing types is not or only partly available. Therefore only population numbers and numbers of charging stations will be considered.
@@ -82,7 +85,7 @@ Berlin exhibits a critical **"Structural Mismatch"** in its infrastructure rollo
 
 ---
 
-### 2. Methodology: Demand vs. Supply
+### 1. Methodology: Demand vs. Supply
 
 #### A. Demand Layer (Population Density)
 * **Metric:** Residents per ZIP code.
@@ -96,7 +99,7 @@ Berlin exhibits a critical **"Structural Mismatch"** in its infrastructure rollo
 
 ---
 
-### 3. Priority 1: The "Crisis Belt" (Inner City Ring)
+### 2. Priority 1: The "Crisis Belt" (Inner City Ring)
 *Definition: High Population Density (>20k) + Low Infrastructure (<10 stations).*
 
 These districts represent the highest ROI (Return on Investment) for new stations because the gap between potential users and available plugs is widest. Residents here generally cannot install Wallboxes.
@@ -115,7 +118,7 @@ These districts represent the highest ROI (Return on Investment) for new station
 
 ---
 
-### 4. Priority 2: The Eastern Dichotomy (The Biesdorf Anomaly)
+### 3. Priority 2: The Eastern Dichotomy (The Biesdorf Anomaly)
 *Definition: A spatial mismatch where supply is located in commercial zones, ignoring residential zones.*
 
 This area highlights a flaw in simple data interpretation:
@@ -129,7 +132,7 @@ This area highlights a flaw in simple data interpretation:
 
 ---
 
-### 5. Priority 3: Outer District Centers
+### 4. Priority 3: Outer District Centers
 *Definition: Localized density spikes in the suburbs.*
 
 * **Spandau (Center - 13581):** A "city within a city" that is currently isolated from the charging network.
@@ -137,7 +140,7 @@ This area highlights a flaw in simple data interpretation:
 
 ---
 
-### 6. Low Priority / No Action Required
+### 5. Low Priority / No Action Required
 
 #### A. Saturated Zones
 * **Mitte (10115, 10117):**
@@ -150,7 +153,7 @@ This area highlights a flaw in simple data interpretation:
 
 ---
 
-### 7. Strategic Recommendations
+### 6. Strategic Recommendations
 
 To maximize utilization rates and support the mobility transition, the rollout strategy must pivot:
 
@@ -163,13 +166,20 @@ The following visualizations compare residential density (demand) against chargi
 
 **Residents**
 
-![Residents](/doc/residents.png)
+![Residents](doc/residents.png)
 
 **Charging Stations**
 
-![Charging Stations](/doc/charging_stations.png)
+![Charging Stations](doc/charging_stations.png)
 
 You can check the application live at: https://electric-loading-stations-in-berlin.streamlit.app/
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+streamlit run main.py
+```
 
 ## Team
 
